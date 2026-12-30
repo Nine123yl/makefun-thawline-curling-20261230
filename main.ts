@@ -1,3 +1,6 @@
+// THAWLINE entrypoint: hands the melting-lake curling game in game/ to the
+// grader — copies game/ and screenshots/ to /output and writes dossier.json
+// titled with the sweep-melt channel rule, 8 ends and 1 sinking house.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
